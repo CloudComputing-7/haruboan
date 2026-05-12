@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# 가상환경
+.venv/
+venv/
+env/
+
+# 테스트
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# 환경변수
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 프론트엔드
+fe/node_modules/
+fe/dist/
+fe/.vite/
+
+# 레거시 (AWS Lambda 잔재, 정리된 파일 보관)
+_legacy/
+
+# 로그
+*.log

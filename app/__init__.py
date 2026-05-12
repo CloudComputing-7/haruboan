@@ -1,0 +1,1 @@
+"""HaruBoan application package."""

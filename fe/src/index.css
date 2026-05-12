@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #6BB8D4;
+  --color-dark: #1E2235;
+  --color-mid: #3D4F6E;
+  --color-light: #E8EAED;
+  --color-off-white: #F5F6F8;
+  --color-accent: #A8D8EA;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* 페이지 스냅 스크롤 */
+.snap-container {
+  height: 100dvh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-y: none;
+}
+
+.snap-section {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  min-height: 100dvh;
+}
+
+/* 모바일에서는 스냅 해제 */
+@media (max-width: 767px) {
+  .snap-container {
+    scroll-snap-type: none;
+    overflow-y: auto;
+  }
+  .snap-section {
+    min-height: auto;
+  }
+}
